@@ -6,3 +6,6 @@ metastore_db/
 derby.log
 data/
 .pytest_cache/
+*:Zone.Identifier
+.tmp_dagster_home_*/
+dagster_home/
