@@ -6,7 +6,7 @@ Pipeline de datos con arquitectura medallón (bronce, plata, oro) sobre PySpark 
 
 - [x] Entorno: WSL2, Java 17, PySpark 3.5.3, Delta Lake 3.2.1
 - [x] Bronce: ingesta cruda del INPC mensual con trazabilidad (fecha de ingesta, archivo, sha256, lote) e idempotencia por huella del archivo
-- [ ] Plata: tipos de dato, deduplicación y pruebas de calidad con pytest
+- [x] Plata: tipos de dato, jerarquía de conceptos, deduplicación, MERGE idempotente y reglas de calidad con pruebas en pytest
 - [ ] Oro: indicadores de inflación y dashboard
 - [ ] Orquestación con Dagster y segunda fuente (Banxico)
 - [ ] Integración continua con GitHub Actions
